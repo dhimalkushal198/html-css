@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission Form</title>
+</head>
+<body>
+
+    <h3>Admission Form</h3>
+    <p><b><u>(Interested Candidates are required to fill up this form:)</u></b></p>
+    <form>
+        <label for="datetime-local">Date : </label>
+        <input type="datetime-local" id="datetime-local" name="datetime-local">
+        <br><br>
+        <label for="name"><b>Full Name : </b></label>
+        <input type="text" id="name" name="name" placeholder="Enter you full name" required>
+        <br><br>
+        <label for="email"><b>Email ID : </b></label>
+        <input type="email" id="email" name="email" placeholder="Enter your email id" required>
+        <br>
+        <br>
+        <label for="Phone"><b>Contact Number :</b></label>
+        <input type="number" id="number" name="number"placeholder="+977 9706949127" required>
+        <br><br>
+        <label for="Address"><b>Temporary Address :</b></label>
+        <input type="text" id="Address" name="address" placeholder="Enter your temporary address here" required>
+        <br><br>
+        <label for="Address"><b>Permanent Address :</b></label>
+        <input type="text" id="address" name="address" placeholder="Enter your permanent address here" not required>
+        <br><br>
+        <label for="course"><b>Course you're interested in :</b></label>
+        <input type="radio" id="course" name="course" value="BCSIT">BCSIT
+        <input type="radio" id="course" name="course" value="Bachelor of Arts">Bachelor of Arts
+        <input type="radio" id="course" name="course" value="BBA">BBA
+        <input type="radio" id="course" name="course" value="BHM">BHM
+        <br><br>
+         <label><b>Your current status:</b>
+            <input type="radio" name="status" value="student">student
+            <input type="radio" name="status" value="employed">employed
+            <input type="radio" name="status" value="unemployed">unemployed
+        </label>
+        <br><br>
+         <label><b>Gender :</b>
+            <input type="radio" name="gender" value="Male">Male
+            <input type="radio" name="gender" value="Female">Female
+            <input type="radio" name="gender" value="Others">Others
+        </label>
+        <br><br>
+        <label for="file"><b>Upload Your Resume here : </b></label>
+        <input type="file" id="file" name="file" (if applicable)>
+        <br><br>
+        <label for="hobbies"><b>Your Hobbies :</b>(only two can be selected)
+        <input type="checkbox" name="hobbies" value="reading">Reading
+        <input type="checkbox" name="hobbies" value="Music">Music
+        <input type="checkbox" name="hobbies" value="Travelling">Travelling
+        <input type="checkbox" name="hobbies" value="Sports">Sports
+        <input type="checkbox" name="hobbies" value="Technology">Technology
+        </label>
+        <br><br>
+        <label for="bio">Your short bio</label>
+        <br><br>
+        <textarea rows="5" cols="30" placeholder="I m ..." ></textarea>
+        <br>
+        <button type="submit">Submit</button>
+        <br><br>
+        <button type="reset">reset</button>
+
+    </form>
+
+    
+</body>
+</html>

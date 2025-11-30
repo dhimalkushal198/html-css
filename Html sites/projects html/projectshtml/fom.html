@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Admission Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 450px;
+            background: #fff;
+            padding: 25px;
+            margin: 50px auto;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+            border-radius: 8px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        label {
+            font-weight: bold;
+            font-size: 14px;
+            display: block;
+            margin-top: 10px;
+        }
+
+        input[type="text"],
+        input[type="date"],
+        input[type="tel"],
+        input[type="email"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        textarea {
+            resize: none;
+        }
+
+        .gender-box,
+        .declaration {
+            margin-top: 10px;
+        }
+
+        .gender-box label {
+            display: inline-block;
+            font-weight: normal;
+            margin-right: 10px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #4CAF50;
+            color: white;
+            border: none;
+            margin-top: 20px;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #45a049;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Student Admission Form</h2>
+
+        <form action="#" method="post">
+
+            <label>Full Name:</label>
+            <input type="text" name="fullname" required>
+
+            <label>Date of Birth:</label>
+            <input type="date" name="dob" required>
+
+            <label>Gender:</label>
+            <div class="gender-box">
+                <input type="radio" name="gender" value="Male"> <label>Male</label>
+                <input type="radio" name="gender" value="Female"> <label>Female</label>
+                <input type="radio" name="gender" value="Other"> <label>Other</label>
+            </div>
+
+            <label>Address:</label>
+            <textarea name="address" rows="3" required></textarea>
+
+            <label>Parent/Guardian Name:</label>
+            <input type="text" name="parent" required>
+
+            <label>Phone Number:</label>
+            <input type="tel" name="phone" required>
+
+            <label>Email:</label>
+            <input type="email" name="email">
+
+            <label>Select Course:</label>
+            <select name="course" required>
+                <option value="">-- Choose Course --</option>
+                <option>Science</option>
+                <option>Management</option>
+                <option>Humanities</option>
+                <option>Computer Science</option>
+            </select>
+
+            <label>Previous School/College:</label>
+            <input type="text" name="previous">
+
+            <label>Upload Photo:</label>
+            <input type="file" name="photo">
+
+            <div class="declaration">
+                <input type="checkbox" required>
+                <label>I confirm that the information given is correct.</label>
+            </div>
+
+            <button type="submit">Submit Application</button>
+
+        </form>
+    </div>
+
+</body>
+</html>

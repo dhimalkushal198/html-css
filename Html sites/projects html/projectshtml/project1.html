@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Admission Form</title>
+</head>
+<body>
+
+    <h2>Student Admission Form</h2>
+
+    <form action="#" method="post">
+
+        <!-- Student Name -->
+        <label for="fullname">Full Name:</label><br>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+        <br><br>
+
+        <!-- Date of Birth -->
+        <label for="dob">Date of Birth:</label><br>
+        <input type="date" id="dob" name="dob" required>
+        <br><br>
+
+        <!-- Gender -->
+        <label>Gender:</label><br>
+        <input type="radio" id="male" name="gender" value="Male">
+        <label for="male">Male</label><br>
+
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label><br>
+
+        <input type="radio" id="other" name="gender" value="Other">
+        <label for="other">Other</label>
+        <br><br>
+
+        <!-- Address -->
+        <label for="address">Address:</label><br>
+        <textarea id="address" name="address" rows="4" cols="40" placeholder="Enter your address" required></textarea>
+        <br><br>
+
+        <!-- Parent / Guardian Name -->
+        <label for="parent">Parent/Guardian Name:</label><br>
+        <input type="text" id="parent" name="parent" placeholder="Enter parent's name" required>
+        <br><br>
+
+        <!-- Contact Number -->
+        <label for="phone">Phone Number:</label><br>
+        <input type="tel" id="phone" name="phone" placeholder="98XXXXXXXX" required>
+        <br><br>
+
+        <!-- Email -->
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" placeholder="example@gmail.com">
+        <br><br>
+
+        <!-- Course Selection -->
+        <label for="course">Select Course:</label><br>
+        <select id="course" name="course" required>
+            <option value="">--Choose a Course--</option>
+            <option value="Science">Science</option>
+            <option value="Management">Management</option>
+            <option value="Humanities">Humanities</option>
+            <option value="Computer Science">Computer Science</option>
+        </select>
+        <br><br>
+
+        <!-- Previous School -->
+        <label for="previous">Previous School/College:</label><br>
+        <input type="text" id="previous" name="previous" placeholder="Enter school/college name">
+        <br><br>
+
+        <!-- Upload Photo -->
+        <label for="photo">Upload Passport-size Photo:</label><br>
+        <input type="file" id="photo" name="photo">
+        <br><br>
+
+        <!-- Declaration -->
+        <input type="checkbox" id="declare" required>
+        <label for="declare">I confirm that the information provided is true.</label>
+        <br><br>
+
+        <!-- Submit Button -->
+        <button type="submit">Submit Application</button>
+
+    </form>
+
+</body>
+</html>

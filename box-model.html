@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Model</title>
+
+    <style>
+        h2 {
+            border: red solid 1px;
+            padding: 10px;
+            margin: 10px;
+            background-color: azure;
+        }
+
+        .box {
+            width: 400px;
+            height: 400px;
+            background-color: bisque;
+            border: 1px solid green;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        #box1 {
+            text-align: justify;
+            background-color: rgb(153, 153, 153);
+        }
+
+        #box2 {
+            /* Add image as background */
+            background-image: url("/HTML/images/data-science-xe1pmo7wm4jcokpd-2462776404.jpg");
+            background-size: 400px;
+            /* background-repeat: round; */
+            background-position: center;
+        }
+
+        #box3 > h1 {
+            text-align: center;
+            color: blueviolet;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            font-weight: bolder;
+            text-shadow: 2px 1px red;
+            font-variant: small-caps;
+            /* font-style: italic; */
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h2>This is second heading</h2>
+    </div>
+
+    <div class="box" id="box1">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis quae quaerat odio fugiat, eveniet facilis quisquam blanditiis unde ipsa vero consectetur, soluta repudiandae quos provident ullam nemo neque, labore modi.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus dolorem fugiat porro asperiores beatae? Obcaecati dolorum maxime ratione sed officia natus, excepturi totam aliquid quaerat, quam unde, deleniti exercitationem. Veniam aspernatur, error qui facilis dicta delectus assumenda neque, quisquam eligendi quis perspiciatis adipisci aliquid! Numquam harum modi eveniet ratione blanditiis eius in molestiae beatae excepturi, quo expedita minus? Dicta eos amet modi animi deserunt quaerat eum facilis dolorum provident, consequatur consequuntur odit perferendis? Odio, sit? Sunt quae eligendi rerum consectetur est nihil necessitatibus corporis laudantium hic perspiciatis veniam a dolorem, iusto nisi, dolore tenetur blanditiis ullam cupiditate distinctio esse saepe.</p>
+    </div>
+
+    <div class="box" id="box2">
+
+    </div>
+
+    <div class="box" id="box3">
+        <h1>Skill Training Nepal</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint, illum. Odit rem laboriosam corporis pariatur, vel accusantium aut dolorum aperiam quaerat atque hic itaque sit obcaecati autem recusandae accusamus consequuntur?</p>
+    </div>
+</body>
+</html>

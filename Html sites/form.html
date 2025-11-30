@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form html</title>
+</head>
+<body>
+    
+     <!-- 
+    form -> used to send data to the server by the user
+    form ma dherai jasto post request use hunxa data send garna lai
+     -->
+    <!-- 
+    form attributes -> action, method, enctype
+    action : where to send he data
+    method: how to send data (GET/POST) 
+
+    elements of form
+    input -> text, email, password, file, date, number, checkbox, 
+    selection(Single/Multiple),radio button, submit button, 
+    reset button  
+
+    label -> to give label to the input element
+    textarea -> to take large text input from the user
+    button -> to create button
+    select -> to create dropdown
+    option -> to create options in dropdown
+
+    attributes of input elements:
+    type: input type
+    id: id of the elemnt
+    name: name of the element
+    class: class of the element
+    placeholder: placeholder text (sample text)
+    required: to make field mandatory
+    readonly: to make field read only
+    vslue: 
+    -->
+    <h1>Html forms</h1>
+    <form>
+        <label for="Name">Enter your name: </label>
+        <input type="Text" placeholder="for eg:John Chamling Rai">
+        <br><br>
+
+        <label for="Email">Enter Your email: </label>
+        <input type="email" placeholder="for eg:dhimalkushal198@gmail.com">
+        <br><br>
+        <label for="password">Enter your password</label> 
+        <input type="password" placeholder="enter your password" >
+        <br>
+        <br>
+        <label for ="number">Enter Your Contact number:</label>
+        <input type ="number" placeholder="eg:+9779706949127">
+        <br><br>
+        <label for="date">Enter your date of birth: </label>
+        <input type="datetime-local" placeholder="for eg:2002-01-20">
+        <br><br>
+        <label for="course">Select your course:
+        <select name="course">
+            <option value="BCA" selected>BCA</option>
+            <option value="BBA">BBA</option>
+            <option value="BCSIT">BCSIT</option>
+        </select>
+        </label>
+        <br><br>
+        <lable for="file">Upload your files here</lable>
+        <input type="file">
+        <br><br>
+        <label>Your current status:
+            <input type="radio" name="status" value="student">student
+            <input type="radio" name="status" value="employed">employed
+            <input type="radio" name="status" value="unemployed">unemployed
+        </label>
+        <br><br>
+        <p>Select your hobbies:</p>
+        <label><input type="checkbox" name="hobby" value="reading">reading</label>
+        <br>
+        <label><input type="checkbox" name="hobby" value="travelling">travelling</label>
+        <br>   
+        <label><input type="checkbox" name="hobby" value="music">music</label>
+        <br>
+        <label><input type="checkbox" name="hobby" value="sports">sports</label>
+        <br><br>
+        <label for="gender">gender</label>
+        <select>
+            <option value="">--select gender--</option>
+            <option>Male </option>
+            <option>female</option>
+            <option>transformer</option>
+        </select>
+        <br><br>
+
+        <label for="bio">Your short bio</label>
+        <br><br>
+        <textarea rows="5" cols="30" placeholder="I m ..." ></textarea>
+        <br>
+        <button type="submit">Submit</button>
+        <br>
+        <button type="reset">reset</button>
+
+    </form>
+
+
+</body>
+</html>
